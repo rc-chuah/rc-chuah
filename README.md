@@ -9,24 +9,6 @@
 <!-- [![GitHub Info](https://stats.justsong.cn/api/github?username=rc-chuah&theme=chartreuse-dark)](https://github.com/songquanpeng/stats-cards) -->
 <!-- [![Github Readme Daily Quotes](https://readme-daily-quotes.vercel.app/api?theme=dark&border_width=0&category=programming)](https://github.com/cheehwatang/github-readme-daily-quotes) -->
 <!-- [<img align="center" src="https://gh-stats-xcards.fly.dev/stats/rc-chuah?theme=chartreuse-dark&card=contribution-graph&hide_border=false" width="500" height="auto" alt="RC Chuah's Github Contribution Graph"/>](https://github.com/LuiisDev21/gh-stats-xcards) -->
-<!--
-## GitAds Sponsored
-[![Sponsored by GitAds](https://gitads.dev/v1/ad-serve?source=rc-chuah/rc-chuah@github)](https://gitads.dev/v1/ad-track?source=rc-chuah/rc-chuah@github)
--->
-<!--
-<p align="left">
-  <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=44928288" target="_blank">
-    <img src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=44928288&image_size=auto&color_scheme=dark" width="500" height="auto" alt="Dashboard stats of @rc-chuah">
-  </a>
-</p>
--->
-<!--
-<p align="left">
-  <a href="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution?user_id=44928288&period=all_times" target="_blank">
-    <img src="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?user_id=44928288&period=all_times&image_size=auto&color_scheme=dark" width="500" height="auto" alt="Contribution Time Distribution of @rc-chuah">
-  </a>
-</p>
--->
 
 ## ⚡ WELCOME TO MY PROFILE
 
